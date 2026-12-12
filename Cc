@@ -70,8 +70,8 @@ end)() then
 					local v16
 
 					local tbl17 = {
-						LibraryUrl = "https:" .. "//nighthub.site/uilibrary.lua",
-						LibraryFile = "NightZ.lua",
+						LibraryUrl = "https:" .. "",
+						LibraryFile = "Peroz.lua",
 					}
 
 					v16 = ({ Load = function()
